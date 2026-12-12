@@ -1,0 +1,3 @@
+fa37f28763ad886daf22975b82edb00797412bdf547d97bc3ba4f04740ef260b  HaoYan-5.0-beta.1-Windows.zip
+760f329145dff6b58731ec89c3e01cac16e2bc17cf3c98ba5d5a50e6cef2c15e  HaoYan-5.0-beta.1-source.zip
+f9764c6a883587b20bee5ccd5eeb71c71827e45b70f2ca51c07590de41c6656f  HaoYan.exe

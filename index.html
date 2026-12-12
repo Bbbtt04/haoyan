@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>豪言 · 无畏契约随机台词工具</title>
+  <meta name="description" content="给无畏契约玩家的 Windows 台词工具。在线试抽 47 句，看看 Ctrl + J 怎么用，下载豪言 5.0 测试版。">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/haoyan.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./quotes.js" defer></script>
+  <script src="./site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h.2"/></symbol>
+  <symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6.4 0 7.2 12 13 12h3m-3-3 3 3-3 3M3 18h2c1.9 0 3.3-1.3 4.7-3.2m4.7-6C15.6 7 16.8 6 18.3 6H21m-3-3 3 3-3 3"/></symbol>
+  <symbol id="dice" viewBox="0 0 24 24"><path d="M12 2 2.8 6.7v10.6L12 22l9.2-4.7V6.7L12 2ZM3 7l9 4.4 9-4.5m-9 4.5V22"/><path d="M12 6.6h.01M6 11h.01m2.5 5.6h.01M18 11h.01m-1.2 3.1h.01m-1.3 3.1h.01" stroke-width="2.3"/></symbol>
+  <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.2 10.1 3v8.3H1zm10.5-1.4L23 1.1v10.2H11.5zM1 12.7h9.1V21L1 19.7zm10.5 0H23v10.2l-11.5-1.7Z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+</svg>
+<header id="top">
+  <div class="mast">
+    <a href="#top" class="brand" aria-label="豪言首页"><span>豪言</span><img src="./assets/mark.svg" width="49" height="46" alt=""></a>
+    <nav id="primary" aria-label="主导航">
+      <a href="#try">在线试抽</a><a href="#guide">使用指南</a><a href="#faq">常见问题</a>
+    </nav>
+    <button type="button" class="btn black compact" data-modal="get"><svg><use href="#download"/></svg>下载豪言</button>
+    <button class="menu" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="primary"><svg><use href="#menu"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="intro">
+      <h1 id="title"><span>打瓦嘴笨？</span><span class="orange">一键放豪言。<svg class="swash" viewBox="0 0 475 38" aria-hidden="true" preserveAspectRatio="none"><path d="M3 32Q68 9 259 9l-8 2Q345 6 459 6l-22 3 33 4-183 6 7-2Q123 17 21 34l11-5z"/><path d="M14 27Q93 6 214 8l53-4-55 6-36 1-4 2Q71 18 9 30ZM219 17l91-1 2-2q89-3 159 0l-33 2 8 1-84 2-16 2-28-2-22 2-36-2ZM27 36l19-5 49-6-41 7-5-1Zm215-15 42-1-18 3z"/></svg></span></h1>
+      <p class="lead">给无畏契约玩家的随机台词工具。内置 47 句，<br class="desktop-break">还能加上你们车队自己的梗。</p>
+      <div class="hero-actions">
+        <button type="button" class="btn primary" data-modal="get"><svg><use href="#windows"/></svg>下载 Windows 版</button>
+        <button type="button" class="btn outline" data-modal="movie"><svg><use href="#play"/></svg>看演示</button>
+      </div>
+      <p class="metadata">v5.0 Beta 1 <b>·</b> Windows 10 / 11 <b>·</b> 免安装</p>
+    </div>
+    <div class="art"><img alt="戴橙色耳机的黑猫，两只爪子按下 Ctrl 和 J 键" src="./assets/haoyan-cat.png" fetchpriority="high" width="1380" height="1122"></div>
+  </section>
+  <section id="try" class="try wrap" aria-label="在线试抽">
+    <div class="quote-content">
+      <h2><svg><use href="#dice"/></svg>在线试抽 <span>/</span> <span id="count">47 句</span></h2>
+      <p class="quote" aria-live="polite" aria-atomic="true"><span id="line">这把我的 刚才看股票去了</span></p>
+    </div>
+    <div class="quote-ops">
+      <button type="button" class="btn primary" id="next"><svg><use href="#shuffle"/></svg>换一句</button>
+      <button type="button" class="btn outline" id="copy"><svg><use href="#copy-icon"/></svg><span>复制</span></button>
+    </div>
+  </section>
+  <div class="info wrap">
+    <section id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">使用指南</h2>
+      <div class="guide-body">
+        <button type="button" class="shot" title="查看大图" aria-label="放大软件界面" data-modal="zoom">
+          <img src="./assets/panel.png" alt="豪言主窗口，默认选中仅复制" width="1116" height="855">
+          <span><svg><use href="#expand"/></svg></span>
+        </button>
+        <ol>
+          <li><button type="button" data-image="panel" aria-pressed="true" aria-label="下载并解压，查看软件主窗口"><span>1</span><span><strong>解压即用</strong>双击 HaoYan.exe，点「换一句」预览台词。</span></button></li>
+          <li><button type="button" data-image="all" aria-pressed="false" aria-label="选择动作，查看全体聊天模式"><span>2</span><span><strong>按下 <kbd>Ctrl</kbd> + <kbd>J</kbd> 再松开</strong>游戏在前台时生效。默认仅复制，自动发送需手动开启。</span></button></li>
+          <li><button type="button" data-image="editor" aria-pressed="false" aria-label="自定义台词，查看词库编辑器"><span>3</span><span><strong>加上车队的梗</strong>点「编辑词库」，每行一句，保存就能抽。</span></button></li>
+        </ol>
+      </div>
+    </section>
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">常见问题</h2>
+      <details><summary>豪言支持哪些系统？</summary><p>桌面软件面向 Windows 10 和 11，需 .NET Framework 4.8 或更高版本。手机和 Mac 可以在本页试抽、复制台词。</p></details>
+      <details><summary>抽到的台词会重复吗？</summary><p>内置 47 句，一轮抽完再洗牌。重开软件或修改词库会开始新一轮。网页试抽和软件里的记录相互独立。</p></details>
+      <details><summary>能添加自己的台词吗？</summary><p>在「编辑词库」里按行粘贴台词。保存时会去掉空行和重复句子，也能导出 TXT 或恢复上一版。个人词库和设置保存在本机。</p></details>
+      <details><summary>按了快捷键，为什么没有发出去？</summary><p>首次使用只会复制。确认游戏窗口在前台、快捷键没有暂停，查看主窗口底部的提示。若 Ctrl + J 被占用，可试备用键 F8，或改为 F6 至 F10。游戏可能不接收模拟按键。</p></details>
+      <details><summary>全体聊天怎么用？有风险吗？</summary><p>选择「全体聊天」并确认风险后，从关闭的聊天框开始按快捷键。工具会尝试打开全体聊天、粘贴并回车，无法确认送达。自动操作有误发和账号处罚风险，请先核对所在区服规则。也可查看 <a href="https://www.riotgames.com/en/terms-of-service" target="_blank" rel="noopener noreferrer">Riot 服务条款</a>。</p></details>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">
+  <a href="#top" class="brand" aria-label="豪言，返回顶部"><span>豪言</span><img src="./assets/mark.svg" width="38" height="36" alt=""></a>
+  <p>玩家自制的非官方工具，与 Riot Games 和腾讯无隶属关系。<br>自动发送可能违反游戏规则并带来账号风险，请勿刷屏。</p>
+  <div class="footer-links"><a href="./assets/使用说明.txt" target="_blank" rel="noopener">使用说明</a><a href="./assets/HaoYan-5.0-beta.1-source.zip" download>下载源码</a></div>
+  <button class="btn compact black" data-modal="get"><svg><use href="#download"/></svg>下载豪言</button>
+</div></footer>
+<dialog id="get" aria-labelledby="get-title">
+  <button type="button" class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button>
+  <h2 id="get-title">下载豪言</h2>
+  <p class="version">v5.0 Beta 1 · Windows 10 / 11 · 免安装</p>
+  <p>解压后运行 <b>HaoYan.exe</b>。需 .NET Framework 4.8 或更高版本，无需管理员权限。请先退出旧版。</p>
+  <p class="caution"><strong>首次使用默认仅复制</strong>快捷键会覆盖剪贴板。自动发送可能违反游戏规则，存在误发和账号处罚风险。测试版未签名，请核对文件来源，遇到安全拦截时不要关闭防护。</p>
+  <a class="btn primary dl" href="./assets/HaoYan-5.0-beta.1-Windows.zip" download><svg><use href="#windows"/></svg>下载 Windows 版 <small>ZIP · 37.7 KB</small></a>
+  <div class="extra-links"><a href="./assets/SHA256.txt" target="_blank" rel="noopener">SHA-256 校验值</a><a href="./assets/HaoYan-5.0-beta.1-source.zip" download>下载源码</a></div>
+</dialog>
+<dialog id="movie" class="media" aria-label="豪言软件演示">
+  <button type="button" class="dismiss" aria-label="关闭视频"><svg><use href="#close"/></svg></button>
+  <video controls playsinline preload="none" poster="./assets/poster.jpg" src="./assets/demo.mp4" aria-label="实战回放和软件操作演示，内嵌中文字幕">浏览器不支持播放视频，<a href="./assets/demo.mp4">打开视频文件</a>。</video>
+</dialog>
+<dialog id="zoom" class="media" aria-label="软件界面大图">
+  <button type="button" class="dismiss" aria-label="关闭大图"><svg><use href="#close"/></svg></button>
+  <img alt="豪言软件界面">
+</dialog>
+<dialog id="manual" aria-labelledby="manual-title">
+ <button type="button" class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button>
+ <h2 id="manual-title">手动复制台词</h2><p>浏览器没有开放剪贴板权限。请长按或按 Ctrl + C 复制下面的台词。</p><textarea readonly rows="3" aria-label="本次台词"></textarea>
+</dialog>
+<div class="sr-only" id="feedback" role="status"></div>
+</body></html>
+
+
