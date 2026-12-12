@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>豪言 · 无畏契约随机台词工具</title>
-  <meta name="description" content="给无畏契约玩家的 Windows 台词工具。在线试抽 47 句，看看 Ctrl + J 怎么用，下载豪言 5.0 测试版。">
+  <meta name="description" content="给无畏契约玩家的 Windows 台词工具。在线试抽 47 句，看看 Ctrl + J 怎么用，下载豪言 5.0 Beta 2，查看快捷键发送和权限设置。">
   <meta name="theme-color" content="#fbfaf7">
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/haoyan.woff2" as="font" type="font/woff2" crossorigin>
@@ -45,7 +45,7 @@
         <button type="button" class="btn primary" data-modal="get"><svg><use href="#windows"/></svg>下载 Windows 版</button>
         <button type="button" class="btn outline" data-modal="movie"><svg><use href="#play"/></svg>看演示</button>
       </div>
-      <p class="metadata">v5.0 Beta 1 <b>·</b> Windows 10 / 11 <b>·</b> 免安装</p>
+      <p class="metadata">v5.0 Beta 2 <b>·</b> Windows 10 / 11 <b>·</b> 免安装</p>
     </div>
     <div class="art">
       <picture>
@@ -74,7 +74,7 @@
         </button>
         <ol>
           <li><button type="button" data-image="panel" aria-pressed="true" aria-label="下载并解压，查看软件主窗口"><span>1</span><span><strong>解压即用</strong>双击 HaoYan.exe，点「换一句」预览台词。</span></button></li>
-          <li><button type="button" data-image="all" aria-pressed="false" aria-label="选择动作，查看全体聊天模式"><span>2</span><span><strong>按下 <kbd>Ctrl</kbd> + <kbd>J</kbd> 再松开</strong>游戏在前台时生效。默认仅复制，自动发送需手动开启。</span></button></li>
+          <li><button type="button" data-image="all" aria-pressed="false" aria-label="选择动作，查看全体聊天模式"><span>2</span><span><strong>按下 <kbd>Ctrl</kbd> + <kbd>J</kbd> 再松开</strong>默认仅复制。要一键发给双方，请选「全体聊天」，关闭聊天框后再按。</span></button></li>
           <li><button type="button" data-image="editor" aria-pressed="false" aria-label="自定义台词，查看词库编辑器"><span>3</span><span><strong>加上车队的梗</strong>点「编辑词库」，每行一句，保存就能抽。</span></button></li>
         </ol>
       </div>
@@ -84,7 +84,7 @@
       <details><summary>豪言支持哪些系统？</summary><p>桌面软件面向 Windows 10 和 11，需 .NET Framework 4.8 或更高版本。手机和 Mac 可以在本页试抽、复制台词。</p></details>
       <details><summary>抽到的台词会重复吗？</summary><p>内置 47 句，一轮抽完再洗牌。重开软件或修改词库会开始新一轮。网页试抽和软件里的记录相互独立。</p></details>
       <details><summary>能添加自己的台词吗？</summary><p>在「编辑词库」里按行粘贴台词。保存时会去掉空行和重复句子，也能导出 TXT 或恢复上一版。个人词库和设置保存在本机。</p></details>
-      <details><summary>按了快捷键，为什么没有发出去？</summary><p>首次使用只会复制。确认游戏窗口在前台、快捷键没有暂停，查看主窗口底部的提示。若 Ctrl + J 被占用，可试备用键 F8，或改为 F6 至 F10。游戏可能不接收模拟按键。</p></details>
+      <details><summary>按了快捷键，为什么没有发出去？</summary><p>默认「仅复制」。发到当前频道，请选「当前聊天框」并先打开空白聊天框。游戏在前台时，按下并松开 Ctrl + J 或备用键（默认 F8）。若 Beta 2 提示「游戏权限更高」，建议用普通权限启动游戏。若游戏必须以管理员身份运行，仅在信任程序时点击「以管理员身份重启」。仍无效时请改用仅复制。</p></details>
       <details><summary>全体聊天怎么用？有风险吗？</summary><p>选择「全体聊天」并确认风险后，从关闭的聊天框开始按快捷键。工具会尝试打开全体聊天、粘贴并回车，无法确认送达。自动操作有误发和账号处罚风险，请先核对所在区服规则。也可查看 <a href="https://www.riotgames.com/en/terms-of-service" target="_blank" rel="noopener noreferrer">Riot 服务条款</a>。</p></details>
     </section>
   </div>
@@ -92,17 +92,18 @@
 <footer><div class="wrap">
   <a href="#top" class="brand" aria-label="豪言，返回顶部"><span>豪言</span><img src="./assets/mark.svg" width="38" height="36" alt=""></a>
   <p>玩家自制的非官方工具，与 Riot Games 和腾讯无隶属关系。<br>自动发送可能违反游戏规则并带来账号风险，请勿刷屏。</p>
-  <div class="footer-links"><a href="./assets/使用说明.txt" target="_blank" rel="noopener">使用说明</a><a href="./assets/HaoYan-5.0-beta.1-source.zip" download>下载源码</a></div>
+  <div class="footer-links"><a href="./assets/使用说明.txt?v=5.0-beta.2" target="_blank" rel="noopener">使用说明</a><a href="./assets/HaoYan-5.0-beta.2-source.zip" download>下载源码</a></div>
   <button class="btn compact black" data-modal="get"><svg><use href="#download"/></svg>下载豪言</button>
 </div></footer>
 <dialog id="get" aria-labelledby="get-title">
   <button type="button" class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button>
   <h2 id="get-title">下载豪言</h2>
-  <p class="version">v5.0 Beta 1 · Windows 10 / 11 · 免安装</p>
-  <p>解压后运行 <b>HaoYan.exe</b>。需 .NET Framework 4.8 或更高版本，无需管理员权限。请先退出旧版。</p>
+  <p class="version">v5.0 Beta 2 · Windows 10 / 11 · 免安装</p>
+  <p>先从托盘退出旧版，再解压运行 <b>HaoYan.exe</b>。需要 .NET Framework 4.8 或更高版本。</p>
+  <p><b>本次更新</b>　新增权限检查。游戏权限更高时，面板会说明为何只能复制，并提供重启选项。</p>
   <p class="caution"><strong>首次使用默认仅复制</strong>快捷键会覆盖剪贴板。自动发送可能违反游戏规则，存在误发和账号处罚风险。测试版未签名，请核对文件来源，遇到安全拦截时不要关闭防护。</p>
-  <a class="btn primary dl" href="./assets/HaoYan-5.0-beta.1-Windows.zip" download><svg><use href="#windows"/></svg>下载 Windows 版 <small>ZIP · 37.7 KB</small></a>
-  <div class="extra-links"><a href="./assets/SHA256.txt" target="_blank" rel="noopener">SHA-256 校验值</a><a href="./assets/HaoYan-5.0-beta.1-source.zip" download>下载源码</a></div>
+  <a class="btn primary dl" href="./assets/HaoYan-5.0-beta.2-Windows.zip" download><svg><use href="#windows"/></svg>下载 Windows 版 <small>ZIP · 40.8 KB</small></a>
+  <div class="extra-links"><a href="./assets/SHA256.txt?v=5.0-beta.2" target="_blank" rel="noopener">SHA-256 校验值</a><a href="./assets/HaoYan-5.0-beta.2-source.zip" download>下载源码</a></div>
 </dialog>
 <dialog id="movie" class="media" aria-label="豪言软件演示">
   <button type="button" class="dismiss" aria-label="关闭视频"><svg><use href="#close"/></svg></button>
