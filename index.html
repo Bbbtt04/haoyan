@@ -47,7 +47,12 @@
       </div>
       <p class="metadata">v5.0 Beta 1 <b>·</b> Windows 10 / 11 <b>·</b> 免安装</p>
     </div>
-    <div class="art"><img alt="戴橙色耳机的黑猫，两只爪子按下 Ctrl 和 J 键" src="./assets/haoyan-cat.png" fetchpriority="high" width="1380" height="1122"></div>
+    <div class="art">
+      <picture>
+        <source type="image/webp" srcset="./assets/haoyan-cat.webp">
+        <img alt="戴橙色耳机的黑猫，两只爪子按下 Ctrl 和 J 键" src="./assets/haoyan-cat.png" fetchpriority="high" width="1380" height="1122">
+      </picture>
+    </div>
   </section>
   <section id="try" class="try wrap" aria-label="在线试抽">
     <div class="quote-content">
@@ -101,7 +106,7 @@
 </dialog>
 <dialog id="movie" class="media" aria-label="豪言软件演示">
   <button type="button" class="dismiss" aria-label="关闭视频"><svg><use href="#close"/></svg></button>
-  <video controls playsinline preload="none" poster="./assets/poster.jpg" src="./assets/demo.mp4" aria-label="实战回放和软件操作演示，内嵌中文字幕">浏览器不支持播放视频，<a href="./assets/demo.mp4">打开视频文件</a>。</video>
+  <video controls playsinline preload="none" poster="./assets/poster.webp" src="./assets/demo-web.mp4" aria-label="实战回放和软件操作演示，内嵌中文字幕">浏览器不支持播放视频，<a href="./assets/demo.mp4">打开视频文件</a>。</video>
 </dialog>
 <dialog id="zoom" class="media" aria-label="软件界面大图">
   <button type="button" class="dismiss" aria-label="关闭大图"><svg><use href="#close"/></svg></button>
